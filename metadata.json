@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Edit - Cinematic Image AI",
+  "description": "A high-performance image editing suite powered by Gemini 2.5 Flash Image. Transform photos with cinematic filters, object removal, and surreal enhancements using natural language prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
